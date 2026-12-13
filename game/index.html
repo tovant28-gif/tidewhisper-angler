@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewhisper Angler — cast far, hook on the !, reel in the green</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #06283f; }
+  #game { position: fixed; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tidewhisper Angler: a fishing game. Aim and charge a cast into lake, river or sea, press when the bite mark flashes to hook one of 18 species, then hold and release to reel it in without snapping the line. Earn coins, fill the catch journal, upgrade rod, bait and line in the tackle shop, and beat each spot's quota for three stars."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
